@@ -1,0 +1,4 @@
+﻿  cpp-CGRGR2-sem4 (Timofey K.).cpp
+C:\Users\Dmitriy\source\repos\cpp-CGRGR2-sem4 (Timofey K.)\cpp-CGRGR2-sem4 (Timofey K.)\cpp-CGRGR2-sem4 (Timofey K.).cpp(250,25): warning C4244: аргумент: преобразование "double" в "GLint", возможна потеря данных
+C:\Users\Dmitriy\source\repos\cpp-CGRGR2-sem4 (Timofey K.)\cpp-CGRGR2-sem4 (Timofey K.)\cpp-CGRGR2-sem4 (Timofey K.).cpp(250,20): warning C4244: аргумент: преобразование "double" в "GLint", возможна потеря данных
+  cpp-CGRGR2-sem4 (Timofey K.).vcxproj -> C:\Users\Dmitriy\source\repos\cpp-CGRGR2-sem4 (Timofey K.)\x64\Debug\cpp-CGRGR2-sem4 (Timofey K.).exe
